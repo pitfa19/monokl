@@ -37,7 +37,7 @@ The research gates and artifacts are inherited. The translation changes how Jcod
 
 ## Project governance and tests
 
-- `.mozak/` and `docs/implementation-packets/` contain Monokl planning and acceptance records. They do not alter runtime behavior.
+- `docs/implementation-packets/` contains Monokl planning and acceptance records. They do not alter runtime behavior.
 - `tests/test_core/test_jcode_payload.py` tests parity coverage, safe install and uninstall, drift refusal, strict model routes, and doctor readiness.
 - `assets/monokl.png` and the shortened `README.md` provide Monokl branding.
 
